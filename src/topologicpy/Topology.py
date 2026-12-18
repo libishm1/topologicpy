@@ -20082,7 +20082,7 @@ class Topology():
         )
 
     @staticmethod
-    def SetDictionary(topology, dictionary, silent: biool = False):
+    def SetDictionary(topology, dictionary, silent: bool = False):
         """
         Sets the input topology's dictionary to the input dictionary.
 
